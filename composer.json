@@ -17,6 +17,7 @@
         "se7enxweb/ezmbpaex-ls": "self.version"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "ezmbpaex",
         "ezpublish-legacy-extension-name": "ezmbpaex"
     }
